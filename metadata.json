@@ -1,0 +1,6 @@
+{
+  "name": "Hikmah Pendita Payroll",
+  "description": "Sistem pembayaran gaji yang interaktif dan mesra mudah alih untuk Hikmah Pendita Resources mengikut undang-undang Malaysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
